@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Residential Construction in Bengaluru | Ayodhya Group</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#ffffff;--bg2:#f3f3f3;--ink:#0a0a0a;--mute:#555;--line:rgba(0,0,0,.14);--acc:#0a0a0a;color-scheme:light}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,Arial,sans-serif;line-height:1.6;overflow-x:hidden;padding-top:env(safe-area-inset-top,0)}
+h1,h2,h3{font-family:'Playfair Display',Georgia,serif;margin:0;line-height:1.15}
+a{color:inherit;text-decoration:none}
+svg{fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+section{padding:90px 6%}
+.wrap{max-width:1180px;margin:auto}
+.eyebrow{display:flex;align-items:center;gap:12px;letter-spacing:.28em;font-size:.72rem;text-transform:uppercase;color:var(--mute)}
+.eyebrow::before{content:"";width:34px;height:1px;background:var(--acc)}
+h2{font-size:clamp(2rem,4vw,3rem);margin:12px 0 16px}
+.lead{color:var(--mute);max-width:620px;margin:0}
+.head{margin:0 auto 54px;text-align:center}.head .lead{margin:0 auto}.head .eyebrow{justify-content:center}.head .eyebrow::after{content:"";width:34px;height:1px;background:var(--acc)}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 28px;border-radius:50px;font-weight:600;font-size:.94rem;border:1px solid var(--ink);cursor:pointer;font-family:inherit;transition:.3s}
+.btn.solid{background:var(--ink);color:#fff}.btn.solid:hover{background:#333;transform:translateY(-2px);box-shadow:0 8px 30px rgba(0,0,0,.3)}
+.btn.ghost{background:transparent}.btn.ghost:hover{background:var(--ink);color:#fff}
+/* nav */
+nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:calc(14px + env(safe-area-inset-top,0)) 6% 14px;display:flex;justify-content:space-between;align-items:center;background:rgba(255,255,255,.85);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:10px;font-family:'Playfair Display',serif;font-size:1.25rem;font-weight:700}
+.brand b{width:34px;height:34px;border-radius:50%;border:1px solid currentColor;display:grid;place-items:center;font-size:1rem}
+.links{display:flex;gap:26px;align-items:center;font-size:.88rem;color:var(--mute)}.links a:hover{color:var(--ink)}
+#burger{display:none;background:none;border:1px solid var(--line);border-radius:8px;padding:6px 12px;font-size:1.2rem;cursor:pointer}
+/* hero */
+#hero{padding-top:140px;background:linear-gradient(rgba(0,0,0,.07) 1px,transparent 1px) 0 0/48px 48px,linear-gradient(90deg,rgba(0,0,0,.07) 1px,transparent 1px) 0 0/48px 48px,#fff;position:relative}
+#hero::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 55%,var(--paper));pointer-events:none}
+.hero{position:relative;z-index:1;display:grid;grid-template-columns:1.05fr .95fr;gap:50px;align-items:center}
+h1{font-size:clamp(2.5rem,6vw,4.6rem);margin:16px 0 20px}
+h1 em{font-style:italic;background:linear-gradient(180deg,#444,#999);-webkit-background-clip:text;background-clip:text;color:transparent}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin:30px 0 40px}
+.stats{display:grid;grid-template-columns:repeat(3,auto);justify-content:start;gap:36px;padding-top:26px;border-top:1px solid var(--line)}
+.stats div{font-family:'Playfair Display',serif;font-size:1.9rem}
+.stats span{display:block;font-family:Inter;font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
+.plan{background:#fff;border:1px solid var(--line);border-radius:24px;padding:22px;box-shadow:0 30px 70px rgba(0,0,0,.12);position:relative}
+.plan::before{content:"PLAN · 30×40 · G+1";position:absolute;top:-12px;left:24px;background:var(--ink);color:#fff;font-size:.66rem;letter-spacing:.2em;padding:4px 12px;border-radius:20px}
+.plan svg{width:100%;display:block;stroke-width:1.4}
+.plan path,.plan rect,.plan line{stroke-dasharray:600;stroke-dashoffset:600;animation:draw 2.8s ease forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+/* scope */
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+.tile{padding:30px 26px;border:1px solid var(--line);border-radius:20px;background:#fff;transition:.35s;position:relative;overflow:hidden}
+.tile::after{content:"";position:absolute;left:0;bottom:0;height:3px;width:0;background:var(--acc);transition:width .5s}
+.tile:hover{transform:translateY(-6px);box-shadow:0 20px 40px rgba(0,0,0,.1)}.tile:hover::after{width:100%}
+.tile svg{width:34px;height:34px;margin-bottom:16px;color:var(--acc)}
+.tile h3{font-size:1.25rem;margin-bottom:6px}.tile p{margin:0;color:var(--mute);font-size:.92rem}
+/* packages */
+#packages{--acc:#fff;background:radial-gradient(ellipse at 50% 0%,#2a2a2a 0%,#050505 62%);color:#fff}
+#packages .eyebrow,#packages .lead{color:#a3a3a3}
+.pk{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px;align-items:stretch}
+.pkg{display:flex;flex-direction:column;padding:34px 28px;border:1px solid rgba(255,255,255,.16);border-radius:24px;background:linear-gradient(160deg,rgba(255,255,255,.07),rgba(255,255,255,.01));position:relative;transition:.4s}
+.pkg:hover{transform:translateY(-8px);border-color:var(--acc)}
+.pkg.pop{border-color:var(--acc);background:linear-gradient(160deg,rgba(255,255,255,.18),rgba(255,255,255,.03))}
+.pkg .flag{position:absolute;top:-13px;right:24px;background:var(--acc);color:#000;font-size:.68rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;padding:5px 14px;border-radius:20px}
+.pkg h3{font-size:1.6rem}.pkg .sub{color:#a3a3a3;font-size:.88rem;margin:4px 0 18px}
+.price{font-family:'Playfair Display',serif;font-size:2.6rem;line-height:1}.price small{font-family:Inter;font-size:.85rem;color:#a3a3a3}
+.pkg ul{list-style:none;margin:24px 0;padding:22px 0 0;border-top:1px solid rgba(255,255,255,.14);display:grid;gap:11px;font-size:.9rem;color:#e4e4e0}
+.pkg li{display:flex;gap:10px}.pkg li::before{content:"✓";color:var(--acc);font-weight:700}
+.pkg .btn{margin-top:auto;justify-content:center;background:#fff;color:#000;border-color:#fff}
+.pkg .btn:hover{background:#cfcfcf;border-color:#cfcfcf}
+.note{margin-top:26px;font-size:.82rem;color:#a3a3a3}
+/* calculator */
+.calc{display:grid;grid-template-columns:1.1fr .9fr;gap:0;background:#fff;border:1px solid var(--line);border-radius:28px;overflow:hidden;box-shadow:0 30px 70px rgba(0,0,0,.1)}
+.inp{padding:40px}.out{--acc:#fff;padding:40px;background:linear-gradient(160deg,#2a2a2a,#050505);color:#fff;display:flex;flex-direction:column}
+.fld{margin-bottom:26px}
+.fld label{display:flex;justify-content:space-between;font-size:.8rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;margin-bottom:12px}
+.fld label output{color:var(--acc);letter-spacing:0}
+input[type=range]{width:100%;accent-color:var(--ink);height:6px}
+.seg{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.seg input{position:absolute;opacity:0;pointer-events:none}
+.seg label{margin:0;text-align:center;padding:12px 8px;border:1px solid var(--line);border-radius:12px;cursor:pointer;letter-spacing:0;text-transform:none;font-weight:500;display:block;transition:.25s;font-size:.88rem}
+.seg input:checked+label{background:var(--ink);color:#fff;border-color:var(--ink)}
+.seg input:focus-visible+label{outline:2px solid var(--acc);outline-offset:2px}
+.chk{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.chk label{display:flex;align-items:center;gap:8px;margin:0;padding:10px 12px;border:1px solid var(--line);border-radius:12px;font-size:.82rem;font-weight:500;letter-spacing:0;text-transform:none;cursor:pointer;justify-content:flex-start}
+.chk input{accent-color:var(--ink)}
+.out small{letter-spacing:.2em;text-transform:uppercase;font-size:.7rem;color:#a3a3a3}
+.total{font-family:'Playfair Display',serif;font-size:clamp(2rem,4vw,2.9rem);margin:6px 0 4px;line-height:1.1}
+.per{color:#a3a3a3;font-size:.9rem;margin-bottom:26px}
+.bars{display:grid;gap:14px;margin-bottom:26px}
+.bar div{display:flex;justify-content:space-between;font-size:.82rem;margin-bottom:5px}
+.bar i{display:block;height:6px;border-radius:6px;background:rgba(255,255,255,.12);overflow:hidden}
+.bar i b{display:block;height:100%;background:var(--acc);border-radius:6px;transition:width .6s}
+.tm{display:flex;justify-content:space-between;padding:14px 0;border-top:1px solid rgba(255,255,255,.14);font-size:.9rem}
+.out .btn{margin-top:auto;justify-content:center;background:#fff;color:#000;border-color:#fff}.out .btn:hover{background:#cfcfcf;border-color:#cfcfcf}
+/* process */
+.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:18px;counter-reset:s;position:relative}
+.steps::before{content:"";position:absolute;top:22px;left:5%;right:5%;height:1px;background:repeating-linear-gradient(90deg,var(--ink) 0 6px,transparent 6px 12px);opacity:.35}
+.step{position:relative;counter-increment:s}
+.step::before{content:counter(s);display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--paper);border:1px solid var(--ink);font-family:'Playfair Display',serif;margin-bottom:18px;position:relative;transition:.3s}
+.step:hover::before{background:var(--ink);color:#fff}
+.step h3{font-size:1.1rem;margin-bottom:6px}.step p{margin:0;color:var(--mute);font-size:.88rem}
+/* faq + cta + footer */
+#process{background:var(--bg2)}
+#projects{background:var(--bg2)}
+.faqw{max-width:800px}
+details{border:1px solid var(--line);border-radius:14px;padding:18px 22px;margin-bottom:12px;background:linear-gradient(145deg,#fff,#ececec)}
+summary{cursor:pointer;font-weight:500;list-style:none;display:flex;justify-content:space-between}
+summary::after{content:"+";font-size:1.3rem}details[open] summary::after{content:"–"}
+details p{color:var(--mute);margin:12px 0 0}
+.band{--acc:#fff;background:radial-gradient(ellipse at 50% 0%,#2a2a2a 0%,#050505 62%);color:#fff;border-radius:28px;padding:60px 40px;text-align:center}
+.band p{color:#a3a3a3;max-width:520px;margin:0 auto 28px}
+.band .btn.solid{background:#fff;color:#000;border-color:#fff}.band .btn.solid:hover{background:#cfcfcf;border-color:#cfcfcf;box-shadow:0 8px 30px rgba(255,255,255,.2)}
+footer{background:#000;color:#fff;padding:40px 6%;text-align:center;font-size:.85rem;color:#a3a3a3}
+footer a{color:#ddd;margin:0 12px}
+/* modal */
+#modal{position:fixed;inset:0;background:rgba(0,0,0,.7);backdrop-filter:blur(6px);z-index:200;display:none;align-items:center;justify-content:center;padding:20px}
+#modal.open{display:flex}
+.mbox{width:min(440px,100%);background:#fff;border-radius:22px;padding:34px;position:relative}
+.mbox h3{font-size:1.6rem;margin-bottom:6px}.mbox p{color:var(--mute);margin:0 0 4px;font-size:.92rem}
+.mbox input,.mbox textarea{width:100%;margin-top:12px;padding:13px 15px;border:1px solid var(--line);border-radius:10px;font:inherit;font-size:.92rem}
+.mbox .btn{width:100%;justify-content:center;margin-top:16px}
+.x{position:absolute;top:10px;right:16px;background:none;border:0;font-size:1.6rem;cursor:pointer}
+.rv{opacity:0;transform:perspective(900px) translateY(50px) rotateX(8deg) scale(.95);filter:blur(5px);transition:opacity .9s,transform .9s cubic-bezier(.2,.7,.2,1),filter .9s;transition-delay:var(--d,0s)}.rv.in{opacity:1;transform:none;filter:none}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.plan *{animation:none!important;stroke-dashoffset:0!important}}
+@media(max-width:900px){.hero,.calc{grid-template-columns:1fr}.steps{grid-template-columns:1fr 1fr}.steps::before{display:none}.inp,.out{padding:28px}}
+@media(max-width:820px){.links{position:absolute;top:100%;left:0;right:0;flex-direction:column;background:var(--paper);padding:20px;display:none;border-bottom:1px solid var(--line)}.links.open{display:flex}#burger{display:block}section{padding:70px 6%}.stats{gap:22px}.band{padding:44px 24px}}
+@media(max-width:480px){.steps,.chk{grid-template-columns:1fr}.stats{grid-template-columns:repeat(3,1fr);gap:10px}.stats div{font-size:1.5rem}}
+
+/* ===== glossy, projects, sticky, chat, scroll ===== */
+#prog{position:fixed;top:0;left:0;height:3px;width:0;background:#000;z-index:150}
+nav{transition:box-shadow .3s}nav.sc{box-shadow:0 10px 30px rgba(0,0,0,.1)}
+.btn{position:relative;overflow:hidden}
+.btn::after{content:"";position:absolute;top:0;left:-120%;width:55%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.7),transparent);transform:skewX(-20deg);transition:left .7s}
+.btn:hover::after{left:140%}
+.btn.solid{background:linear-gradient(180deg,#444,#000);box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 8px 26px rgba(0,0,0,.28)}
+.btn.solid:hover{background:linear-gradient(180deg,#555,#111);box-shadow:inset 0 1px 0 rgba(255,255,255,.4),0 10px 36px rgba(0,0,0,.4)}
+.pkg .btn,.out .btn,.band .btn.solid{background:linear-gradient(180deg,#fff,#cfcfcf);color:#000;box-shadow:inset 0 1px 0 #fff,0 8px 26px rgba(255,255,255,.15)}
+.pkg .btn:hover,.out .btn:hover,.band .btn.solid:hover{background:linear-gradient(180deg,#fff,#e2e2e2);box-shadow:0 10px 40px rgba(255,255,255,.3)}
+.tile,.pkg,.prj,.calc,.plan{box-shadow:inset 0 1px 0 rgba(255,255,255,.9),0 14px 34px rgba(0,0,0,.1)}
+.tile{background:linear-gradient(145deg,#fff,#ececec)}
+.pkg{box-shadow:inset 0 1px 0 rgba(255,255,255,.22),0 20px 50px rgba(0,0,0,.5);overflow:hidden}
+.tile::before,.pkg::before,.prj::before{content:"";position:absolute;top:0;left:-120%;width:55%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.9),transparent);transform:skewX(-20deg);transition:left .9s;pointer-events:none;z-index:3}
+.pkg::before,.prj .art::after{background:linear-gradient(100deg,transparent,rgba(255,255,255,.25),transparent)}
+.tile:hover::before,.pkg:hover::before,.prj:hover::before{left:140%}
+.flt{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-bottom:36px}
+.flt button{padding:10px 22px;border-radius:50px;border:1px solid var(--line);background:#fff;font:500 .86rem Inter,sans-serif;cursor:pointer;transition:.3s}
+.flt button:hover{border-color:#000}
+.flt button.on{background:linear-gradient(180deg,#444,#000);color:#fff;border-color:#000;box-shadow:inset 0 1px 0 rgba(255,255,255,.35)}
+.pg{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px}
+.prj{position:relative;overflow:hidden;border-radius:22px;border:1px solid var(--line);background:linear-gradient(145deg,#fff,#ececec);transition:transform .4s,box-shadow .4s}
+.prj:hover{transform:translateY(-8px);box-shadow:0 26px 54px rgba(0,0,0,.2)}
+.prj.hide{display:none}
+.art{position:relative;aspect-ratio:5/3;overflow:hidden;background:radial-gradient(ellipse at 50% 0%,#3a3a3a,#050505 70%)}
+.art::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(115deg,transparent 0 40px,rgba(255,255,255,.04) 40px 41px)}
+.art::after{content:"";position:absolute;top:0;left:-120%;width:55%;height:100%;transform:skewX(-20deg);transition:left .9s}
+.prj:hover .art::after{left:140%}
+.art svg{position:absolute;inset:12% 10%;width:80%;height:76%;color:#fff;stroke-width:1.3;transition:transform .7s cubic-bezier(.2,.7,.2,1)}
+.prj:hover .art svg{transform:scale(1.12) translateY(-4px)}
+.st{position:absolute;top:14px;left:14px;z-index:2;background:#fff;color:#000;font-size:.66rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;padding:5px 12px;border-radius:20px}
+.pi{padding:22px 24px 24px}.pi h3{font-size:1.35rem}.loc{margin:2px 0 16px;color:var(--mute);font-size:.88rem}
+.pm{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:18px}
+.pm span{background:#fff;border:1px solid var(--line);border-radius:10px;padding:8px 6px;font-size:.66rem;letter-spacing:.1em;text-transform:uppercase;color:var(--mute);text-align:center}
+.pm b{display:block;font:600 .95rem Inter,sans-serif;letter-spacing:0;text-transform:none;color:var(--ink)}
+.go{display:flex;justify-content:space-between;font-weight:600;font-size:.9rem;padding-top:14px;border-top:1px solid var(--line)}
+.go i{font-style:normal;transition:transform .3s}.go:hover i{transform:translateX(6px)}
+.note2{text-align:center;color:var(--mute);font-size:.8rem;margin-top:26px}
+.sticky{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom,0));display:flex;flex-direction:column;gap:12px;z-index:90}
+.sticky a,.sticky button{width:52px;height:52px;border-radius:50%;border:1px solid #000;background:linear-gradient(180deg,#4a4a4a,#000);color:#fff;display:grid;place-items:center;cursor:pointer;box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 8px 24px rgba(0,0,0,.3);transition:.3s}
+.sticky a:hover,.sticky button:hover{transform:scale(1.1)}
+.sticky svg{width:24px;height:24px}
+#up{opacity:0;pointer-events:none;transform:translateY(10px)}#up.show{opacity:1;pointer-events:auto;transform:none}
+#chat{--line:rgba(255,255,255,.14);color:#fff;position:fixed;right:18px;bottom:calc(90px + env(safe-area-inset-bottom,0));width:min(340px,calc(100vw - 36px));height:440px;display:none;flex-direction:column;background:#0b0b0b;border:1px solid var(--line);border-radius:18px;z-index:95;box-shadow:0 20px 60px #000;overflow:hidden}
+#chat.open{display:flex}
+.ch{padding:14px 18px;background:linear-gradient(180deg,#2b2b2b,#111);display:flex;justify-content:space-between;font-weight:600}
+.ch button{background:none;border:0;color:#fff;font-size:1.2rem;cursor:pointer}
+#msgs{flex:1;overflow-y:auto;padding:14px;display:flex;flex-direction:column;gap:10px;font-size:.88rem}
+.m{max-width:85%;padding:10px 14px;border-radius:14px}
+.m.b{background:#1c1c1c;border:1px solid var(--line);align-self:flex-start}.m.u{background:#fff;color:#000;align-self:flex-end}
+.qr{display:flex;flex-wrap:wrap;gap:6px;padding:0 14px 8px}
+.qr button{background:none;border:1px solid var(--line);color:#fff;border-radius:20px;padding:5px 11px;font-size:.75rem;cursor:pointer}.qr button:hover{background:#fff;color:#000}
+.cf{display:flex;border-top:1px solid var(--line)}
+.cf input{flex:1;background:#000;border:0;color:#fff;padding:13px;font-family:inherit;outline:none}
+.cf button{background:#fff;border:0;padding:0 16px;font-weight:600;cursor:pointer}
+
+/* ===== hero v2 ===== */
+#hero{--acc:#fff;--mute:#a3a3a3;color:#fff;padding:140px 6% 70px;overflow:hidden;background:radial-gradient(ellipse at 70% 0%,#2e2e2e 0%,#050505 65%)}
+#hero::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(115deg,transparent 0 60px,rgba(255,255,255,.03) 60px 61px),linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px) 0 0/48px 48px,linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px) 0 0/48px 48px;pointer-events:none}
+#hero::after{display:none}
+#hero .wrap{position:relative;z-index:1}
+#hero .hero{align-items:center}
+#hero .lead{color:#a3a3a3}
+#hero h1{background:linear-gradient(180deg,#fff 35%,#808080);-webkit-background-clip:text;background-clip:text;color:transparent}
+#hero h1 em{background:linear-gradient(180deg,#fff,#9a9a9a);-webkit-background-clip:text;background-clip:text}
+#hero .btn{border-color:#fff}
+#hero .btn.solid,.est .btn.solid{background:linear-gradient(180deg,#fff,#cfcfcf);color:#000;box-shadow:inset 0 1px 0 #fff,0 8px 30px rgba(255,255,255,.18)}
+#hero .btn.solid:hover{box-shadow:0 10px 44px rgba(255,255,255,.35)}
+#hero .btn.ghost{color:#fff}#hero .btn.ghost:hover{background:#fff;color:#000}
+.badge{display:inline-flex;align-items:center;gap:10px;padding:7px 16px;border:1px solid rgba(255,255,255,.22);border-radius:30px;background:rgba(255,255,255,.06);backdrop-filter:blur(8px);font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;color:#d8d8d8}
+.badge i{width:8px;height:8px;border-radius:50%;background:#fff;box-shadow:0 0 0 0 rgba(255,255,255,.6);animation:ping 2s infinite}
+@keyframes ping{70%{box-shadow:0 0 0 10px rgba(255,255,255,0)}100%{box-shadow:0 0 0 0 rgba(255,255,255,0)}}
+.trust{list-style:none;display:flex;gap:22px;flex-wrap:wrap;margin:0;padding:22px 0 0;border-top:1px solid rgba(255,255,255,.14);font-size:.86rem;color:#d0d0d0}
+.trust li::before{content:"✓";margin-right:8px;font-weight:700;color:#fff}
+.vis{position:relative;padding:20px 0}
+.vis svg{width:100%;display:block;color:#fff;stroke-width:1.3;position:relative;z-index:1}
+.vis svg path{stroke-dasharray:700;stroke-dashoffset:700;animation:draw 3s ease forwards}
+.vis svg text{fill:#a3a3a3;stroke:none;font:11px Inter,sans-serif;letter-spacing:.1em}
+.glow{position:absolute;inset:8% 10%;background:radial-gradient(circle,rgba(255,255,255,.22),transparent 65%);filter:blur(30px)}
+.chip{position:absolute;z-index:2;padding:14px 20px;border-radius:16px;background:linear-gradient(145deg,rgba(255,255,255,.16),rgba(255,255,255,.04));border:1px solid rgba(255,255,255,.25);backdrop-filter:blur(14px);box-shadow:inset 0 1px 0 rgba(255,255,255,.3),0 20px 40px rgba(0,0,0,.5);animation:flt 5s ease-in-out infinite}
+.chip small{display:block;font-size:.66rem;letter-spacing:.16em;text-transform:uppercase;color:#a3a3a3}
+.chip b{font:600 1.25rem 'Playfair Display',serif}
+.c1{top:2%;left:-2%}.c2{bottom:6%;right:0;animation-delay:-2.5s}
+@keyframes flt{50%{transform:translateY(-10px)}}
+.est{position:relative;z-index:1;margin-top:56px;display:grid;grid-template-columns:1fr 1fr 1.1fr auto;gap:18px;align-items:end;padding:22px 26px;border-radius:22px;background:linear-gradient(145deg,rgba(255,255,255,.12),rgba(255,255,255,.03));border:1px solid rgba(255,255,255,.2);backdrop-filter:blur(16px);box-shadow:inset 0 1px 0 rgba(255,255,255,.28),0 30px 60px rgba(0,0,0,.45)}
+.ef label{display:block;font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;color:#a3a3a3;margin-bottom:8px}
+.fi{display:flex;align-items:center;background:rgba(0,0,0,.45);border:1px solid rgba(255,255,255,.18);border-radius:12px;padding:0 14px}
+.fi input,.ef select{width:100%;background:rgba(0,0,0,.45);border:0;color:#fff;font:500 1rem Inter,sans-serif;padding:13px 0;outline:none}
+.fi input{background:none}.fi span{color:#a3a3a3;font-size:.8rem}
+.ef select{border:1px solid rgba(255,255,255,.18);border-radius:12px;padding:13px 14px}
+.ef select option{color:#000}
+.fi:focus-within,.ef select:focus{border-color:#fff}
+.rs{font:600 1.7rem 'Playfair Display',serif;line-height:1.5}
+.est .btn{justify-content:center;white-space:nowrap}
+@media(max-width:900px){#hero{padding-top:120px}.est{grid-template-columns:1fr 1fr}.est .res,.est .btn{grid-column:1/-1}.c1{left:0}}
+@media(max-width:480px){.est{grid-template-columns:1fr;padding:20px}.chip{padding:10px 14px}.chip b{font-size:1rem}}
+@media(prefers-reduced-motion:reduce){.vis svg path{animation:none;stroke-dashoffset:0}.chip,.badge i{animation:none}}
+
+/* hero photo */
+.frame{position:absolute;inset:20px 0;border-radius:26px;overflow:hidden;border:1px solid rgba(255,255,255,.25);box-shadow:inset 0 1px 0 rgba(255,255,255,.3),0 40px 80px rgba(0,0,0,.6);background:#111}
+.frame img{width:100%;height:100%;object-fit:cover;display:block;transform:scale(1.06);transition:transform 1.4s cubic-bezier(.2,.7,.2,1)}
+.vis:hover .frame img{transform:scale(1.12)}
+.frame::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.25),rgba(0,0,0,.62)),linear-gradient(100deg,transparent 40%,rgba(255,255,255,.12) 50%,transparent 60%);background-size:100% 100%,250% 100%;background-position:0 0,-100% 0;animation:sheen 6s ease-in-out infinite}
+@keyframes sheen{60%,100%{background-position:0 0,200% 0}}
+.vis svg{filter:drop-shadow(0 2px 8px rgba(0,0,0,.7))}
+.vis.noimg .frame{display:none}
+.vis:not(.noimg) .glow{opacity:.5}
+@media(prefers-reduced-motion:reduce){.frame::after{animation:none}}
+
+/* services dropdown */
+.dd{position:relative}.dd>a::after{content:" ▾";font-size:.7em}
+.dd .menu{position:absolute;top:100%;left:-10px;min-width:190px;margin-top:10px;padding:8px;background:#fff;border:1px solid rgba(0,0,0,.14);border-radius:14px;box-shadow:0 20px 40px rgba(0,0,0,.15);display:none}
+.dd .menu::before{content:"";position:absolute;left:0;right:0;top:-12px;height:12px}
+.dd .menu a{display:block;padding:10px 14px;border-radius:8px;color:#0a0a0a;white-space:nowrap}
+.dd .menu a:hover,.dd .menu a.cur{background:#f3f3f3;color:#000}.dd .menu a.cur{font-weight:600}
+.dd:hover .menu,.dd.open .menu{display:block}
+@media(max-width:820px){.dd .menu{position:static;display:block;box-shadow:none;border:0;padding:0 0 0 14px;margin:6px 0 0;background:none}.dd>a::after{content:""}.dd .menu a{padding:8px 0}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<g id="h1"><path d="M20 110h160M40 110V60l60-35 60 35v50M80 110V80h40v30M55 75h18M127 75h18"/></g>
+<g id="h2"><path d="M25 110h150M40 110V40h120v70M40 70h120M60 55h20M120 55h20M60 90h20M120 90h20M92 110V90h16v20"/></g>
+<g id="h3"><path d="M50 110h100M60 110V25h80v85M75 40h12M113 40h12M75 62h12M113 62h12M75 84h12M113 84h12M95 110V95h10v15"/></g></defs></svg>
+<div id="prog"></div>
+<nav>
+  <a class="brand" href="index.html"><b>A</b>Ayodhya Group</a>
+  <button id="burger" aria-label="Menu">☰</button>
+  <div class="links" id="links"><a href="#scope">What We Build</a><a href="#projects">Projects</a><a href="#packages">Packages</a><a href="#calculator">Cost Calculator</a><a href="#process">Process</a><a href="#faq">FAQ</a><div class="dd"><a href="#" onclick="event.stopPropagation();this.parentNode.classList.toggle('open');return false">Our Services</a><div class="menu"><a href="flats.html">Flat Sales</a><a href="construction.html" class="cur">Construction</a><a href="interiors.html">Interiors</a></div></div><a class="btn solid" style="padding:9px 20px;color:#fff" href="#" onclick="openM();return false">Enquire Now</a></div>
+</nav>
+
+<section id="hero"><div class="wrap">
+  <div class="hero">
+    <div class="hl">
+      <span class="badge"><i></i>Now building across Bengaluru</span>
+      <h1>Build the home you've <em>imagined</em>, on budget and on time.</h1>
+      <p class="lead">Quality materials, skilled site teams and fixed-milestone payments, with one accountable team from drawings to handover.</p>
+      <div class="cta"><a class="btn solid" href="#calculator">Estimate My Cost →</a><a class="btn ghost" href="#projects">See Our Projects</a></div>
+      <ul class="trust"><li>Itemised quotes</li><li>Milestone payments</li><li>Quality-checked</li></ul>
+    </div>
+    <div class="vis" aria-hidden="true">
+      <div class="glow"></div>
+      <div class="frame"><img src="images/hero.jpg" alt="Ayodhya Group residential construction site in Bengaluru" onerror="this.parentNode.parentNode.classList.add('noimg');this.remove()"></div>
+      <svg viewBox="0 0 460 360"><path d="M30 300h400"/><path d="M90 300V122h280v178"/><path d="M78 122h304"/><path d="M90 210h280"/><path d="M120 150h56v36h-56zM232 150h56v36h-56zM300 150h40v36h-40z"/><path d="M120 236h56v40h-56zM300 236h40v64"/><path d="M216 300v-64h60v64M246 236v64"/><path d="M90 340h280M90 334v12M370 334v12M410 122v178M404 122h12M404 300h12"/><text x="230" y="334" text-anchor="middle">40'-0"</text><text x="428" y="214" transform="rotate(90 428 214)" text-anchor="middle">28'-0"</text></svg>
+      <div class="chip c1"><small>Starting from</small><b>₹1,850 / sq ft</b></div>
+      <div class="chip c2"><small>Typical delivery</small><b>8–14 months</b></div>
+    </div>
+  </div>
+  <div class="est">
+    <div class="ef"><label for="qa">Total built-up area</label><div class="fi"><input id="qa" type="number" min="500" max="15000" step="50" value="2400"><span>sq ft</span></div></div>
+    <div class="ef"><label for="qp">Package</label><select id="qp"><option value="0">Essential</option><option value="1" selected>Signature</option><option value="2">Elite</option></select></div>
+    <div class="ef res"><label>Quick estimate</label><div class="rs" id="qo">–</div></div>
+    <a class="btn solid" href="#calculator">Fine-tune in calculator →</a>
+  </div>
+</div></section>
+
+<section id="scope"><div class="wrap">
+  <div class="head rv"><div class="eyebrow">What We Build</div><h2>Homes for every plot and plan</h2><p class="lead">From first-time home builders to families expanding what they already own.</p></div>
+  <div class="tiles">
+    <div class="tile rv"><svg viewBox="0 0 24 24"><path d="M3 11 12 3l9 8M5 10v11h14V10M10 21v-6h4v6"/></svg><h3>Independent Houses</h3><p>Custom homes on your own plot, designed around your family and vastu needs.</p></div>
+    <div class="tile rv" style="--d:.1s"><svg viewBox="0 0 24 24"><path d="M4 21V9l8-6 8 6v12M4 14h16M9 21v-4h6v4"/></svg><h3>Duplex &amp; Villas</h3><p>Multi-floor layouts with smart space planning and premium finishes.</p></div>
+    <div class="tile rv" style="--d:.2s"><svg viewBox="0 0 24 24"><path d="M4 20h16M6 20V8l6-4 6 4v12M10 12h4M10 16h4"/></svg><h3>Rental Buildings</h3><p>Efficient multi-unit construction built for strong rental returns.</p></div>
+    <div class="tile rv" style="--d:.3s"><svg viewBox="0 0 24 24"><path d="M14 6l4 4M3 21l4-1 11-11-3-3L4 17zM13 5l3 3"/></svg><h3>Extensions &amp; Renovation</h3><p>Add a floor or refresh your home with minimal disruption.</p></div>
+  </div>
+</div></section>
+
+<section id="projects"><div class="wrap">
+  <div class="head rv"><div class="eyebrow">Our Work</div><h2>Projects we build</h2><p class="lead">A look at the homes and buildings our teams have delivered and are building across Bengaluru.</p></div>
+  <div class="flt rv" id="flt"><button class="on" data-f="all">All</button><button data-f="villa">Villas</button><button data-f="duplex">Duplex</button><button data-f="rental">Rental Buildings</button></div>
+  <div class="pg" id="pg"><article class="prj rv" data-t="villa" style="--d:0.00s"><div class="art"><svg viewBox="0 0 200 120"><use href="#h1"/></svg><span class="st">Completed</span></div><div class="pi"><h3>Sunrise Villa</h3><p class="loc">Whitefield, Bengaluru</p><div class="pm"><span><b>2,400</b>sq ft</span><span><b>G+1</b>Floors</span><span><b>Signature</b>Package</span></div><a class="go" href="#" onclick="openM();return false">Build something similar <i>→</i></a></div></article><article class="prj rv" data-t="duplex" style="--d:0.08s"><div class="art"><svg viewBox="0 0 200 120"><use href="#h2"/></svg><span class="st">Completed</span></div><div class="pi"><h3>Green Nest</h3><p class="loc">Yelahanka, Bengaluru</p><div class="pm"><span><b>1,800</b>sq ft</span><span><b>G+1</b>Floors</span><span><b>Essential</b>Package</span></div><a class="go" href="#" onclick="openM();return false">Build something similar <i>→</i></a></div></article><article class="prj rv" data-t="rental" style="--d:0.16s"><div class="art"><svg viewBox="0 0 200 120"><use href="#h3"/></svg><span class="st">Ongoing</span></div><div class="pi"><h3>Skyline Residency</h3><p class="loc">JP Nagar, Bengaluru</p><div class="pm"><span><b>4,500</b>sq ft</span><span><b>G+3</b>Floors</span><span><b>Signature</b>Package</span></div><a class="go" href="#" onclick="openM();return false">Build something similar <i>→</i></a></div></article><article class="prj rv" data-t="villa" style="--d:0.24s"><div class="art"><svg viewBox="0 0 200 120"><use href="#h1"/></svg><span class="st">Completed</span></div><div class="pi"><h3>Marble Court</h3><p class="loc">Sarjapur Road, Bengaluru</p><div class="pm"><span><b>3,200</b>sq ft</span><span><b>G+2</b>Floors</span><span><b>Elite</b>Package</span></div><a class="go" href="#" onclick="openM();return false">Build something similar <i>→</i></a></div></article><article class="prj rv" data-t="duplex" style="--d:0.32s"><div class="art"><svg viewBox="0 0 200 120"><use href="#h2"/></svg><span class="st">Ongoing</span></div><div class="pi"><h3>Twin Homes</h3><p class="loc">HSR Layout, Bengaluru</p><div class="pm"><span><b>2,800</b>sq ft</span><span><b>G+1</b>Floors</span><span><b>Signature</b>Package</span></div><a class="go" href="#" onclick="openM();return false">Build something similar <i>→</i></a></div></article><article class="prj rv" data-t="rental" style="--d:0.40s"><div class="art"><svg viewBox="0 0 200 120"><use href="#h3"/></svg><span class="st">Completed</span></div><div class="pi"><h3>Orchid Apartments</h3><p class="loc">Hebbal, Bengaluru</p><div class="pm"><span><b>5,200</b>sq ft</span><span><b>G+3</b>Floors</span><span><b>Essential</b>Package</span></div><a class="go" href="#" onclick="openM();return false">Build something similar <i>→</i></a></div></article></div>
+  <p class="note2">Sample project details shown. Replace with your own completed projects.</p>
+</div></section>
+
+<section id="packages"><div class="wrap">
+  <div class="head rv"><div class="eyebrow">Packages</div><h2>Choose your construction package</h2><p class="lead">Three clear tiers with specifications listed upfront, so you know exactly what you are paying for.</p></div>
+  <div class="pk">
+    <div class="pkg rv"><h3>Essential</h3><div class="sub">Smart, durable and value-focused</div><div class="price">₹1,850<small> / sq ft</small></div>
+      <ul><li>Branded cement &amp; TMT steel</li><li>Vitrified tile flooring</li><li>Standard electrical &amp; plumbing</li><li>Emulsion paint, UPVC windows</li><li>Basic modular fittings</li></ul>
+      <a class="btn" href="#calculator" data-pk="0">Calculate this</a></div>
+    <div class="pkg pop rv" style="--d:.1s"><span class="flag">Most Popular</span><h3>Signature</h3><div class="sub">The balance of quality and cost</div><div class="price">₹2,250<small> / sq ft</small></div>
+      <ul><li>Premium cement &amp; Fe-550 steel</li><li>Large-format tiles, granite counters</li><li>Concealed wiring, branded switches</li><li>Premium paint, teak main door</li><li>Designer bath fittings</li><li>Basic false ceiling</li></ul>
+      <a class="btn" href="#calculator" data-pk="1">Calculate this</a></div>
+    <div class="pkg rv" style="--d:.2s"><h3>Elite</h3><div class="sub">Luxury finish, every detail</div><div class="price">₹2,850<small> / sq ft</small></div>
+      <ul><li>Top-grade structure &amp; waterproofing</li><li>Italian-finish marble &amp; wood flooring</li><li>Smart-home ready wiring</li><li>Premium sanitaryware &amp; glass</li><li>Full false ceiling &amp; lighting</li><li>Interior woodwork add-on</li></ul>
+      <a class="btn" href="#calculator" data-pk="2">Calculate this</a></div>
+  </div>
+  <p class="note">Rates are indicative for Bengaluru and exclude GST, approvals and land. Final quote follows a site visit and drawings.</p>
+</div></section>
+
+<section id="calculator"><div class="wrap">
+  <div class="head rv"><div class="eyebrow">Cost Calculator</div><h2>Estimate your construction cost</h2><p class="lead">Adjust the inputs and see a live estimate, breakdown and timeline.</p></div>
+  <div class="calc rv">
+    <div class="inp">
+      <div class="fld"><label for="area">Built-up area per floor <output id="areaO">1,200 sq ft</output></label><input type="range" id="area" min="500" max="5000" step="50" value="1200"></div>
+      <div class="fld"><label>Number of floors</label><div class="seg" id="fl"><input type="radio" name="fl" id="f1" value="1"><label for="f1">Ground</label><input type="radio" name="fl" id="f2" value="2" checked><label for="f2">G + 1</label><input type="radio" name="fl" id="f3" value="3"><label for="f3">G + 2</label></div></div>
+      <div class="fld"><label>Package</label><div class="seg" id="pk"><input type="radio" name="pk" id="p0" value="0"><label for="p0">Essential</label><input type="radio" name="pk" id="p1" value="1" checked><label for="p1">Signature</label><input type="radio" name="pk" id="p2" value="2"><label for="p2">Elite</label></div></div>
+      <div class="fld" style="margin:0"><label>Add-ons</label><div class="chk" id="ex">
+        <label><input type="checkbox" value="120000">Compound wall &amp; gate</label><label><input type="checkbox" value="80000">Sump &amp; borewell</label>
+        <label><input type="checkbox" value="210000">3 kW solar</label><label><input type="checkbox" value="650000">Home lift</label></div></div>
+    </div>
+    <div class="out">
+      <small>Estimated cost</small><div class="total" id="tot">–</div><div class="per" id="per"></div>
+      <div class="bars" id="bars"></div>
+      <div class="tm"><span>Built-up area</span><b id="ta"></b></div>
+      <div class="tm"><span>Approx. timeline</span><b id="tt"></b></div>
+      <a class="btn" href="#" onclick="openM(true);return false">Get a Detailed Quote →</a>
+    </div>
+  </div>
+</div></section>
+
+<section id="process"><div class="wrap">
+  <div class="head rv"><div class="eyebrow">How It Works</div><h2>From plot to handover in five steps</h2></div>
+  <div class="steps">
+    <div class="step rv"><h3>Consultation</h3><p>Share your plot, needs and budget with our team.</p></div>
+    <div class="step rv" style="--d:.1s"><h3>Design &amp; Quote</h3><p>Drawings, 3D views and a clear itemised quote.</p></div>
+    <div class="step rv" style="--d:.2s"><h3>Agreement</h3><p>Fixed scope, milestones and payment schedule.</p></div>
+    <div class="step rv" style="--d:.3s"><h3>Construction</h3><p>Supervised build with regular progress updates.</p></div>
+    <div class="step rv" style="--d:.4s"><h3>Handover</h3><p>Quality checks, snag fixes and key handover.</p></div>
+  </div>
+</div></section>
+
+<section id="faq"><div class="wrap faqw">
+  <div class="head rv"><div class="eyebrow">FAQ</div><h2>Common questions</h2></div>
+  <details><summary>How accurate is the calculator?</summary><p>It gives a realistic range for planning. Your final quote depends on soil conditions, design, approvals and material choices confirmed after a site visit.</p></details>
+  <details><summary>Are there hidden charges?</summary><p>No. Every quote is itemised and our payments are tied to construction milestones.</p></details>
+  <details><summary>Can I customise a package?</summary><p>Yes. You can upgrade individual items such as flooring, fittings or woodwork without moving to a higher package.</p></details>
+  <details><summary>How long does construction take?</summary><p>Most homes take 8 to 14 months depending on size and floors. The calculator shows an approximate timeline.</p></details>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap"><div class="band rv"><h2>Ready to start building?</h2><p>Book a free consultation and get a tailored quote for your plot.</p><a class="btn solid" href="#" onclick="openM();return false">Book a Free Consultation</a></div></div></section>
+
+<footer><a href="index.html">Home</a><a href="flats.html">Flats</a><a href="interiors.html">Interiors</a><a href="#packages">Packages</a><a href="#calculator">Calculator</a><a href="#faq">FAQ</a><p>© 2026 Ayodhya Group · Bengaluru, Karnataka</p></footer>
+
+<div class="sticky">
+  <a id="up" href="#hero" aria-label="Back to top"><svg viewBox="0 0 24 24"><path d="M6 15l6-6 6 6"/></svg></a>
+  <a href="#" onclick="openM();return false" aria-label="Call"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></a>
+  <a href="#" onclick="openM();return false" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M21 12a8.5 8.5 0 0 1-12.4 7.5L3 21l1.6-5.3A8.5 8.5 0 1 1 21 12zM9 9.5c.4 2.4 2.6 4.6 5.5 5.5l1.5-1.5-2-1-1 .8a4 4 0 0 1-2-2l.8-1-1-2z"/></svg></a>
+  <button id="chatBtn" aria-label="Chat bot"><svg viewBox="0 0 24 24"><rect x="4" y="8" width="16" height="12" rx="3"/><path d="M12 8V5M9 13v1M15 13v1M9 17h6"/><circle cx="12" cy="4" r="1"/></svg></button>
+</div>
+<div id="chat"><div class="ch">Ayodhya Assistant <button id="chatX" aria-label="Close chat">×</button></div>
+  <div id="msgs"><div class="m b">Hi! 👋 Ask me about our construction packages, costs or projects.</div></div>
+  <div class="qr"><button>Packages</button><button>Cost estimate</button><button>Projects</button><button>Book a visit</button></div>
+  <div class="cf"><input id="ci" placeholder="Type a message..."><button id="cs">Send</button></div></div>
+
+<div id="modal"><div class="mbox"><button class="x" id="mx" aria-label="Close">×</button>
+  <h3>Get a Detailed Quote</h3><p>Tell us about your plot and we’ll call you back.</p>
+  <form id="f"><input required placeholder="Full name"><input required type="tel" placeholder="Phone number"><textarea id="msg" rows="3" placeholder="Message (optional)"></textarea><button class="btn solid" type="submit">Request Call Back</button></form>
+  <p id="ok" style="display:none;text-align:center;margin-top:20px">Thank you! Our team will contact you shortly.</p></div></div>
+
+<script>
+var $=function(i){return document.getElementById(i)},R=[1850,2250,2850],N=['Essential','Signature','Elite'];
+var fmt=function(n){return '₹'+Math.round(n).toLocaleString('en-IN')},cr=function(n){return n>=1e7?'₹'+(n/1e7).toFixed(2)+' Cr':'₹'+(n/1e5).toFixed(1)+' L'};
+$('burger').onclick=function(){$('links').classList.toggle('open')};$('links').onclick=function(){$('links').classList.remove('open')};
+var cur=0,last='';
+function calc(){
+ var a=+$('area').value,f=+document.querySelector('[name=fl]:checked').value,p=+document.querySelector('[name=pk]:checked').value;
+ var ex=0;document.querySelectorAll('#ex input:checked').forEach(function(c){ex+=+c.value});
+ var tb=a*f,base=tb*R[p],tot=base+ex,lo=tot*.95,hi=tot*1.05;
+ $('areaO').textContent=a.toLocaleString('en-IN')+' sq ft';
+ $('per').textContent=fmt(R[p])+' / sq ft · '+N[p]+' package';
+ $('ta').textContent=tb.toLocaleString('en-IN')+' sq ft';
+ var m=Math.min(18,Math.round(5+tb/500));$('tt').textContent=m+'–'+(m+2)+' months';
+ var sp=[['Structure & shell',.42],['Finishing & flooring',.27],['Electrical & plumbing',.18],['Labour & supervision',.13]];
+ $('bars').innerHTML=sp.map(function(s){return '<div class="bar"><div><span>'+s[0]+'</span><span>'+cr(base*s[1])+'</span></div><i><b style="width:'+s[1]*100/.42*.9+'%"></b></i></div>'}).join('')+(ex?'<div class="bar"><div><span>Add-ons</span><span>'+cr(ex)+'</span></div><i><b style="width:'+Math.min(100,ex/tot*100*2)+'%"></b></i></div>':'');
+ last=fmt(tot);
+ var from=cur,t0=performance.now();cur=tot;
+ (function s(t){var k=Math.min(1,(t-t0)/500);$('tot').textContent=cr(from+(tot-from)*k)+(k<1?'':'');if(k<1)requestAnimationFrame(s);else $('tot').textContent=cr(lo)+' – '+cr(hi)})(t0);
+ $('msg').dataset.q='Estimate: '+cr(lo)+' – '+cr(hi)+' ('+N[p]+', '+tb+' sq ft, '+f+' floor(s))';
+}
+document.querySelectorAll('.calc input').forEach(function(i){i.addEventListener('input',calc)});
+document.querySelectorAll('[data-pk]').forEach(function(b){b.onclick=function(){$('p'+b.dataset.pk).checked=true;calc()}});
+function openM(q){$('msg').value=q?$('msg').dataset.q:'';$('modal').classList.add('open')}
+$('mx').onclick=function(){$('modal').classList.remove('open')};
+$('modal').onclick=function(e){if(e.target===$('modal'))$('modal').classList.remove('open')};
+$('f').onsubmit=function(e){e.preventDefault();$('f').style.display='none';$('ok').style.display='block';setTimeout(function(){$('modal').classList.remove('open')},2500)};
+var rv=document.querySelectorAll('.rv');
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){var e=x.target;e.classList.add('in');io.unobserve(e);setTimeout(function(){e.classList.remove('rv','in');e.style.removeProperty('--d')},1800)}})},{threshold:.12});rv.forEach(function(e){io.observe(e)})}else rv.forEach(function(e){e.classList.remove('rv')});
+var pr=$('prog'),nv=document.querySelector('nav'),pl=document.querySelector('.vis'),up=$('up'),tk=false;
+function onS(){tk=false;var y=window.scrollY,mx=document.documentElement.scrollHeight-innerHeight;pr.style.width=(mx>0?y/mx*100:0)+'%';nv.classList.toggle('sc',y>20);up.classList.toggle('show',y>600);
+ if(y<innerHeight*1.2)pl.style.transform='translateY('+(y*-.12)+'px) rotate('+(y*.006)+'deg)'}
+addEventListener('scroll',function(){if(!tk){tk=true;requestAnimationFrame(onS)}},{passive:true});onS();
+$('flt').onclick=function(e){var b=e.target.closest('button');if(!b)return;document.querySelectorAll('#flt button').forEach(function(x){x.classList.toggle('on',x===b)});document.querySelectorAll('.prj').forEach(function(p){p.classList.remove('rv','in');p.classList.toggle('hide',b.dataset.f!=='all'&&p.dataset.t!==b.dataset.f)})};
+$('chatBtn').onclick=function(){$('chat').classList.toggle('open')};$('chatX').onclick=function(){$('chat').classList.remove('open')};
+function say(t,c){var d=document.createElement('div');d.className='m '+c;d.textContent=t;$('msgs').appendChild(d);$('msgs').scrollTop=1e5}
+function go(id){setTimeout(function(){location.hash=id},900)}
+function reply(q){q=q.toLowerCase();say(q,'u');var r='Hello! Ask me about packages, cost estimates, projects or booking a visit.';
+ if(/package|essential|signature|elite|rate|sq ?ft/.test(q)){r='We offer Essential, Signature and Elite packages, starting from about ₹1,850/sq ft (indicative). Taking you to Packages.';go('packages')}
+ else if(/cost|estimat|calc|budget|price/.test(q)){r='Use our Cost Calculator for a live estimate based on area, floors and package. Taking you there.';go('calculator')}
+ else if(/project|work|portfolio|built/.test(q)){r='Here are some of the homes and buildings we have built across Bengaluru.';go('projects')}
+ else if(/time|long|month|duration/.test(q))r='Most homes take about 8 to 14 months depending on size and floors.';
+ else if(/visit|book|enquir|call|quote|consult/.test(q)){r='Great! Please fill in the form and our team will call you back.';setTimeout(openM,900)}
+ setTimeout(function(){say(r,'b')},500)}
+document.querySelectorAll('.qr button').forEach(function(b){b.onclick=function(){reply(b.textContent)}});
+function send(){var v=$('ci').value.trim();if(v){reply(v);$('ci').value=''}}
+$('cs').onclick=send;$('ci').onkeydown=function(e){if(e.key==='Enter')send()};
+calc();
+
+function qe(){var a=Math.max(0,+$('qa').value||0),p=+$('qp').value;$('qo').textContent=a?cr(a*R[p]*.95)+' – '+cr(a*R[p]*1.05):'–'}
+$('qa').oninput=qe;$('qp').onchange=qe;qe();
+</script>
+</body>
+</html>
