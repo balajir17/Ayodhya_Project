@@ -284,7 +284,7 @@ section#services,section#projects,section#reviews{background:#fff}
 .hbg{position:absolute;inset:0;display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none;z-index:0;background:#050505}
 .hbg::-webkit-scrollbar{display:none}
 .hbg img,.hbg video{flex:0 0 100%;width:100%;height:100%;object-fit:cover;scroll-snap-align:start;display:block}
-#hero::before{background:linear-gradient(90deg,rgba(0,0,0,.85) 0%,rgba(0,0,0,.58) 55%,rgba(0,0,0,.35) 100%),linear-gradient(180deg,rgba(0,0,0,.3),rgba(0,0,0,.6));z-index:1}
+/* #hero::before{background:linear-gradient(90deg,rgba(53, 51, 51, 0.85) 0%,rgba(0,0,0,.58) 55%,rgba(0,0,0,.35) 100%),linear-gradient(180deg,rgba(35, 34, 34, 0.3),rgba(0,0,0,.6));z-index:1} */
 #hero .wrap{z-index:2}
 .hd{bottom:22px}
 .vis{min-height:380px}
@@ -412,7 +412,7 @@ $('mas').innerHTML=html;
 
 /* ===== HERO: automatic background slider (or video) ===== */
 var HERO_VIDEO="";  /* e.g. "images/hero.mp4" - if set, plays instead of the slider */
-var HERO_IMGS=["IMG_0007.JPG","IMG_0012.JPG","IMG_0019.JPG","IMG_0003.JPG"];
+var HERO_IMGS=["IMG_0007.JPG","img_new1.JPG","img_new2.JPG","img_new3.JPG"];
 (function(){var hs=$('hs'),hd=$('hd'),cur=0,timer,x0=null;
  if(HERO_VIDEO){hs.innerHTML='<video src="'+HERO_VIDEO+'" autoplay muted loop playsinline></video>';hd.remove();return}
  HERO_IMGS.forEach(function(f,i){var im=new Image();im.alt='Interior by Ayodhya Group';im.loading=i?'lazy':'eager';

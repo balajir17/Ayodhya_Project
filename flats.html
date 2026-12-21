@@ -322,14 +322,12 @@ nav{transition:box-shadow .3s}nav.sc{box-shadow:0 10px 30px rgba(0,0,0,.1)}
 @media(max-width:820px){.dd .menu{position:static;display:block;box-shadow:none;border:0;padding:0 0 0 14px;margin:6px 0 0;background:none}.dd>a::after{content:""}.dd .menu a{padding:8px 0}}
 
 /* Hero right-side horizontal project scroller */
-/* Hero background: rotating project photography */
+/* Static full-hero background image (no slideshow) */
 #hero{isolation:isolate;background:#080808}
-#hero::before{z-index:0;opacity:.18}
+#hero::before{z-index:0;opacity:0}
 .hero-bg-slides{position:absolute;inset:0;z-index:0;overflow:hidden;pointer-events:none}
-.hero-bg-slides::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.88),rgba(0,0,0,.62) 55%,rgba(0,0,0,.78)),linear-gradient(0deg,rgba(0,0,0,.35),rgba(0,0,0,.15))}
-.hero-bg-slides img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;animation:heroBgFade 35s linear infinite;filter:blur(1px);transform:scale(1.04)}
-.hero-bg-slides img:nth-child(1){animation-delay:0s}.hero-bg-slides img:nth-child(2){animation-delay:5s}.hero-bg-slides img:nth-child(3){animation-delay:10s}.hero-bg-slides img:nth-child(4){animation-delay:15s}.hero-bg-slides img:nth-child(5){animation-delay:20s}.hero-bg-slides img:nth-child(6){animation-delay:25s}.hero-bg-slides img:nth-child(7){animation-delay:30s}
-@keyframes heroBgFade{0%,2%{opacity:0}5%,14%{opacity:.48}17%,100%{opacity:0}}
+/* .hero-bg-slides::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.88),rgba(0,0,0,.62) 55%,rgba(0,0,0,.78)),linear-gradient(0deg,rgba(0,0,0,.42),rgba(0,0,0,.25))} */
+.hero-bg-slides img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;opacity:.48;filter:blur(0);transform:none;animation:none}
 /* Restore entrance animation on all 4 ongoing and 3 completed project cards */
 #ongoing .pc,#completed .pc{animation:projectCardIn .75s cubic-bezier(.2,.7,.2,1) both}
 #ongoing .pc:nth-child(1),#completed .pc:nth-child(1){animation-delay:.05s}
@@ -337,7 +335,7 @@ nav{transition:box-shadow .3s}nav.sc{box-shadow:0 10px 30px rgba(0,0,0,.1)}
 #ongoing .pc:nth-child(3),#completed .pc:nth-child(3){animation-delay:.31s}
 #ongoing .pc:nth-child(4){animation-delay:.44s}
 @keyframes projectCardIn{from{opacity:0;transform:translateY(28px) scale(.985)}to{opacity:1;transform:translateY(0) scale(1)}}
-@media(prefers-reduced-motion:reduce){.hero-bg-slides img{animation:none;opacity:.18}.hero-bg-slides img:not(:first-child){display:none}#ongoing .pc,#completed .pc{animation:none;opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){#ongoing .pc,#completed .pc{animation:none;opacity:1;transform:none}}
 #hero .hero{grid-template-columns:1.05fr .95fr;gap:50px;}
 #hero .hero-project-panel{height:490px;min-width:0;padding:22px;border:1px solid rgba(255,255,255,.18);border-radius:24px;background:linear-gradient(145deg,rgba(255,255,255,.12),rgba(255,255,255,.035));box-shadow:inset 0 1px 0 rgba(255,255,255,.18),0 24px 55px rgba(0,0,0,.35);overflow:hidden;}
 .hero-project-panel-head{display:flex;flex-direction:column;gap:5px;margin-bottom:16px;color:#fff}
@@ -516,7 +514,7 @@ $('cg').innerHTML=COMPLETED.map(function(p){
  var bg=$('heroBgSlides');
  var allProjects=ONGOING.map(function(p){return {name:p.name,img:ODIR+p.img};})
    .concat(COMPLETED.map(function(p){return {name:p.name,img:CDIR+p.img};}));
- if(bg){bg.innerHTML=allProjects.map(function(p){return '<img src="'+encodeURI(p.img)+'" alt="" loading="eager" onerror="this.remove()">';}).join('');}
+if(bg){bg.innerHTML='<img src="images/flats/apartment2.jpg" alt="" loading="eager">';}
  if(!track) return;
  var items=ONGOING.map(function(p){return {name:p.name,img:ODIR+p.img,status:'Ongoing',target:'#ongoing'};})
    .concat(COMPLETED.map(function(p){return {name:p.name,img:CDIR+p.img,status:'Completed',target:'#completed'};}));
