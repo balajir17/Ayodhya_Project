@@ -410,120 +410,21 @@ $('mas').innerHTML=html;
 /* Mobile portfolio Read More toggle. Desktop gallery is unchanged. */
 (function(){var gallery=$('mas'),button=$('portfolioMore');if(!gallery||!button)return;button.onclick=function(){var expanded=gallery.classList.toggle('expanded');button.textContent=expanded?'Show Less':'Read More';button.setAttribute('aria-expanded',String(expanded));};})();
 
-
-/* ===== HERO: automatic background slider ===== */
-var HERO_VIDEO = "";
-var HERO_IMGS = [
-  "IMG_0007.JPG",
-  "img_new1.JPG",
-  "img_new2.JPG",
-  "img_new3.JPG"
-];
-
-(function () {
-  var hs = $('hs');
-  var hd = $('hd');
-  var cur = 0;
-  var timer;
-
-  if (HERO_VIDEO) {
-    hs.innerHTML = '<video src="' + HERO_VIDEO +
-      '" autoplay muted loop playsinline></video>';
-    hd.remove();
-    return;
-  }
-
-  var loaded = [];
-  var completed = 0;
-
-  HERO_IMGS.forEach(function (file, i) {
-    var img = new Image();
-    img.alt = 'Interior by Ayodhya Group';
-
-    function finish() {
-      completed++;
-
-      if (completed === HERO_IMGS.length) {
-        loaded.forEach(function (image) {
-          if (image) hs.appendChild(image);
-        });
-
-        if (!hs.children.length) {
-          console.error("No hero images loaded. Check image paths.");
-          return;
-        }
-
-        build();
-        play();
-      }
-    }
-
-    img.onload = function () {
-      loaded[i] = img;
-      finish();
-    };
-
-    img.onerror = function () {
-      console.error("Image not found:", DIR + file);
-      finish();
-    };
-
-    img.src = DIR + file;
-  });
-
-  function build() {
-    hd.innerHTML = '';
-
-    for (var i = 0; i < hs.children.length; i++) {
-      var b = document.createElement('button');
-      b.setAttribute('aria-label', 'Slide ' + (i + 1));
-      b.dataset.i = i;
-      hd.appendChild(b);
-    }
-
-    show(0);
-  }
-
-  function show(i) {
-    var n = hs.children.length;
-    if (!n) return;
-
-    cur = (i + n) % n;
-
-    Array.from(hs.children).forEach(function (img) {
-      img.style.transform = 'translateX(-' + cur * 100 + '%)';
-    });
-
-    Array.from(hd.children).forEach(function (b, j) {
-      b.classList.toggle('on', j === cur);
-    });
-  }
-
-  function play() {
-    clearInterval(timer);
-    if (hs.children.length > 1) {
-      timer = setInterval(function () {
-        show(cur + 1);
-      }, 3500);
-    }
-  }
-
-  hd.onclick = function (e) {
-    var b = e.target.closest('button');
-    if (b) {
-      show(+b.dataset.i);
-      play();
-    }
-  };
-
-  document.addEventListener('visibilitychange', function () {
-    if (document.hidden) {
-      clearInterval(timer);
-    } else {
-      play();
-    }
-  });
+/* ===== HERO: automatic background slider (or video) ===== */
+var HERO_VIDEO="";  /* e.g. "images/hero.mp4" - if set, plays instead of the slider */
+var HERO_IMGS=["IMG_0007.JPG","IMG_0024.JPG","IMG_0025.JPG","IMG_0026.JPG"];
+(function(){var hs=$('hs'),hd=$('hd'),cur=0,timer,x0=null;
+ if(HERO_VIDEO){hs.innerHTML='<video src="'+HERO_VIDEO+'" autoplay muted loop playsinline></video>';hd.remove();return}
+ HERO_IMGS.forEach(function(f,i){var im=new Image();im.alt='Interior by Ayodhya Group';im.loading=i?'lazy':'eager';
+  im.onerror=function(){im.remove();build()};im.src=DIR+f;hs.appendChild(im)});
+ function build(){var n=hs.children.length;hd.innerHTML='';for(var i=0;i<n;i++){var b=document.createElement('button');b.setAttribute('aria-label','Slide '+(i+1));b.dataset.i=i;hd.appendChild(b)}show(Math.min(cur,Math.max(n-1,0)))}
+ function show(i){var n=hs.children.length;if(!n)return;cur=(i+n)%n;[].forEach.call(hs.children,function(im){im.style.transform='translateX(-'+cur*100+'%)'});[].forEach.call(hd.children,function(b,j){b.classList.toggle('on',j===cur)})}
+ function play(){clearInterval(timer);timer=setInterval(function(){show(cur+1)},3500)}
+ hd.onclick=function(e){var b=e.target.closest('button');if(b){show(+b.dataset.i);play()}};
+ hs.addEventListener('touchstart',function(e){x0=e.touches[0].clientX},{passive:true});
+ hs.addEventListener('touchend',function(e){if(x0===null)return;var d=e.changedTouches[0].clientX-x0;if(Math.abs(d)>40){show(cur+(d<0?1:-1));play()}x0=null});
+ document.addEventListener('visibilitychange',function(){document.hidden?clearInterval(timer):play()});
+ build();play();
 })();
-
 </script>
 </body></html>
